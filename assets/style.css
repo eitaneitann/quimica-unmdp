@@ -12,3 +12,12 @@ input[type=text]{width:100%;max-width:260px}.ok{color:var(--a)}.no{color:var(--b
 .bar{height:10px;background:#0a1222;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--b),var(--a))}
 svg{max-width:100%;height:auto;display:block;margin:auto}svg text{fill:var(--tx);font:13px system-ui}
 .pt{display:grid;grid-template-columns:repeat(18,minmax(44px,1fr));gap:3px;min-width:850px}.el{border:0;border-radius:6px;padding:3px;text-align:center;color:#06101f;line-height:1.15;font-size:9px}.el b{display:block;font-size:15px}
+#bg{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.pt .el i{display:block;font-style:normal;font-size:8px;font-weight:700;overflow-wrap:anywhere}.pt{grid-template-columns:repeat(18,minmax(54px,1fr));min-width:1030px}
+.el{transition:transform .15s}.el:hover{transform:scale(1.18);position:relative;z-index:2}
+.tiles{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.tile{text-align:left;background:var(--card);transition:transform .2s,box-shadow .2s}.tile:hover{transform:translateY(-4px);box-shadow:0 8px 22px #38e1c633}.tile span{display:block;max-height:0;overflow:hidden;opacity:0;font-size:14px;transition:.35s}.tile.open span{max-height:200px;opacity:1;margin-top:6px}.memo .tile.open span{filter:blur(5px)}.memo .tile.open:active span,.memo .tile.open:hover span{filter:none}[hidden]{display:none!important}
+.node{cursor:pointer;transition:filter .2s}.node:hover{filter:brightness(1.6)}.flow{stroke-dasharray:8 6;animation:flow 1s linear infinite}@keyframes flow{to{stroke-dashoffset:-14}}
+@media (prefers-reduced-motion:no-preference){.rv{opacity:0}.rv.in{animation:up .5s ease both}a.card{transition:transform .2s,border-color .2s}a.card:hover{transform:translateY(-4px);border-color:var(--a)}.bar i{animation:grow 1s ease}.pop{animation:pop .4s}.shake{animation:shake .4s}}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}@keyframes grow{from{width:0}}@keyframes pop{50%{transform:scale(1.03)}}@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.cf{position:fixed;width:8px;height:8px;border-radius:2px;pointer-events:none;z-index:20;animation:cf 1s ease-out forwards}@keyframes cf{to{transform:translate(var(--x),calc(var(--y) + 220px)) rotate(500deg);opacity:0}}
+input[type=email],input[type=password]{width:100%;max-width:260px}
