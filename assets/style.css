@@ -13,7 +13,7 @@ input[type=text]{width:100%;max-width:260px}.ok{color:var(--a)}.no{color:var(--b
 svg{max-width:100%;height:auto;display:block;margin:auto}svg text{fill:var(--tx);font:13px system-ui}
 .pt{display:grid;grid-template-columns:repeat(18,minmax(44px,1fr));gap:3px;min-width:850px}.el{border:0;border-radius:6px;padding:3px;text-align:center;color:#06101f;line-height:1.15;font-size:9px}.el b{display:block;font-size:15px}
 #bg{position:fixed;inset:0;z-index:-1;pointer-events:none}
-.pt .el i{display:block;font-style:normal;font-size:8px;font-weight:700;overflow-wrap:anywhere}.pt{grid-template-columns:repeat(18,minmax(54px,1fr));min-width:1030px}
+.pt{grid-template-columns:repeat(18,minmax(54px,1fr));min-width:1030px}
 .el{transition:transform .15s}.el:hover{transform:scale(1.18);position:relative;z-index:2}
 .tiles{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.tile{text-align:left;background:var(--card);transition:transform .2s,box-shadow .2s}.tile:hover{transform:translateY(-4px);box-shadow:0 8px 22px #38e1c633}.tile span{display:block;max-height:0;overflow:hidden;opacity:0;font-size:14px;transition:.35s}.tile.open span{max-height:200px;opacity:1;margin-top:6px}.memo .tile.open span{filter:blur(5px)}.memo .tile.open:active span,.memo .tile.open:hover span{filter:none}[hidden]{display:none!important}
 .node{cursor:pointer;transition:filter .2s}.node:hover{filter:brightness(1.6)}.flow{stroke-dasharray:8 6;animation:flow 1s linear infinite}@keyframes flow{to{stroke-dashoffset:-14}}
@@ -21,3 +21,7 @@ svg{max-width:100%;height:auto;display:block;margin:auto}svg text{fill:var(--tx)
 @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}@keyframes grow{from{width:0}}@keyframes pop{50%{transform:scale(1.03)}}@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
 .cf{position:fixed;width:8px;height:8px;border-radius:2px;pointer-events:none;z-index:20;animation:cf 1s ease-out forwards}@keyframes cf{to{transform:translate(var(--x),calc(var(--y) + 220px)) rotate(500deg);opacity:0}}
 input[type=email],input[type=password]{width:100%;max-width:260px}
+.pt{grid-template-columns:22px repeat(18,minmax(56px,1fr));min-width:1090px}.pt .el{font-size:7.5px;overflow:hidden}.pt .el span{display:block;font-size:8px}.pt .el:hover{transform:none}.lab{text-align:center;font-size:11px;color:var(--mut);align-self:center}
+#tbtn{position:fixed;right:12px;bottom:14px;z-index:30;background:var(--a);color:#04110f;font-weight:700;border:0;box-shadow:0 4px 16px #0008}
+#tpan{position:fixed;left:0;right:0;bottom:0;height:45vh;overflow:auto;z-index:25;background:#0b1220;border-top:2px solid var(--a);padding:8px 8px 70px}#tpan.big{height:85vh}body.contabla main{padding-bottom:50vh}
+.guia>summary{font-size:16px}.guia .f{font-size:14px;line-height:1.8}
